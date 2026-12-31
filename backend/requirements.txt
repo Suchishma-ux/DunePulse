@@ -1,6 +1,0 @@
-flask
-scikit-learn
-pandas
-numpy
-pulp>=2.8,<3
-pytest
