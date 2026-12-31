@@ -3,7 +3,7 @@
 An AI-powered resource intelligence system for Arrakis. It chooses where to
 extract spice while making sure settlements get water first.
 
-![DunePulse dashboard](docs/dashboard.png)
+![DunePulse dashboard](dashboard.png)
 
 ## Problem
 
